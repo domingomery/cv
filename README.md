@@ -239,6 +239,7 @@
 * 4.1 &nbsp; &nbsp; &nbsp; &nbsp;  **Cap 04: ÉTICA &mdash; Lo bueno, lo malo y lo feo de la IA**
 * 4.1 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Presentación [[PDF]](https://github.com/domingomery/cv/blob/main/clases/CV04_Etica/presentaciones/CV04B_GBU.pdf) [[PPT]](https://github.com/domingomery/cv/blob/main/clases/CV04_Etica/presentaciones/pptx/CV04B_GBU.pptx)
 * 2.1 &nbsp; &nbsp; &nbsp; &nbsp;  **Material de apoyo para la clase**
+* 4.1 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Paper: Lo bueno, lo malo y lo feo [[Paper]](https://github.com/domingomery/cv/blob/main/clases/CV04_Etica/extras/PaperGBU.pdf)
 * 4.1 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Paper: Fairness and Machine Learning: Barocas,Hardt, Narayanan [[Book]](https://fairmlbook.org/pdf/fairmlbook.pdf)
 * 4.1 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Video: Ethics in AI: A Challenging Task - Ricardo Baeza-Yates [[YouTube]](https://youtu.be/rMU9pJCyJYY)
 * 4.1 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Video: Fairness, part 1 - Moritz Hardt - MLSS 2020 [[YouTube]](https://youtu.be/Igq_S_7IfOU)
@@ -266,4 +267,4 @@
 ---
 
 
-Updated on 26-Nov-2026 at 10:29 by Domingo Mery
+Updated on 09-Dec-2026 at 09:40 by Domingo Mery
